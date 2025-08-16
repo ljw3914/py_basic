@@ -1,0 +1,4 @@
+2025-08-16 10:17:36,822 - INFO - Flask 应用已初始化完成
+2025-08-16 10:17:38,343 - INFO - Flask 应用已初始化完成
+2025-08-16 10:17:38,504 - WARNING - Endpoint: route_map, Path: /, Method: GET, Content: ImmutableMultiDict([])
+2025-08-16 10:17:38,801 - WARNING - Endpoint: None, Path: /favicon.ico, Method: GET, Content: ImmutableMultiDict([])
